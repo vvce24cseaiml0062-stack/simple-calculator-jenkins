@@ -2,6 +2,10 @@
 pipeline {
     agent any
 
+    environment {
+        DOCKER_REPO = 'Simple-Calculator-Jenkins'
+    }
+
     stages {
         stage('SCM Synchronization') {
             steps {
